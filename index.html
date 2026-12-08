@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Catequesis El Santo Cristo</title>
+<meta name="description" content="Espacio de formación y material para los catequistas de la Parroquia El Santo Cristo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: cálida, serena, de parroquia; poco texto y aire.
+   IDEA: una estampita / boletín parroquial: dorado, vino y blanco.
+   PICTURE: la capilla dibujada con su campanario y rayos de sol.
+   COLOUR+TYPE: amarillo dorado dominante, vino del logo como acento; Cormorant + Nunito Sans.
+   LAYOUT: encabezado, portada amarilla, tarjetas de catequesis, carpetas, cita, pie. */
+:root{color-scheme:light dark;
+  --bg:light-dark(#fffdf8,#1d1714);--ink:light-dark(#2b2320,#f4ece2);--soft:light-dark(#6b5d55,#c9bcb0);
+  --gold:light-dark(#f0c24f,#3a2d14);--gold-ink:light-dark(#2b2320,#fbe6ad);--wine:light-dark(#8e1b2c,#e98a96);
+  --wine-bg:light-dark(#8e1b2c,#4a1219);--card:light-dark(#ffffff,#2a211d);--line:light-dark(#eadfce,#40342d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.05;text-wrap:balance;margin:0}
+a{color:inherit}
+.wrap{max-width:1140px;margin:0 auto}
+.band{padding:clamp(40px,6vw,88px) max(5vw,18px)}
+:focus-visible{outline:3px solid var(--wine);outline-offset:3px;border-radius:6px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px max(5vw,18px);flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand img{height:56px;width:auto}
+.brand b{font-family:"Cormorant Garamond",Georgia,serif;font-size:22px;font-weight:700;line-height:1.1}
+.brand small{display:block;font-size:13px;color:var(--soft);font-weight:600}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{text-decoration:none;font-weight:600;font-size:15px;padding:10px 14px;border-radius:999px;min-height:44px;display:inline-flex;align-items:center}
+nav a:hover{background:var(--gold);color:var(--gold-ink)}
+@media(max-width:600px){nav{display:none}}
+</style>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#inicio">
+      <img src="logo-125.png" alt="Parroquia El Santo Cristo, 125 años (1901–2026)" width="393" height="217">
+    </a>
+    <nav aria-label="Secciones">
+      <a href="#catequesis">Catequesis</a>
+      <a href="#material">Material</a>
+      <a href="#recursos">Recursos</a>
+      <a href="#parroquia">Parroquia</a>
+    </nav>
+  </div>
+</header>
+
+<style>
+.hero{background:var(--gold);color:var(--gold-ink)}
+.hero .wrap{display:grid;gap:clamp(28px,4vw,48px)}
+.intro{text-align:center;max-width:760px;margin:0 auto}
+.hero h1{font-size:clamp(46px,7vw,84px);font-weight:700}
+.hero .hi{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-weight:600;font-size:clamp(32px,4vw,44px);line-height:1.1;color:var(--wine);margin:0 0 6px}
+.hero p.lead{font-size:clamp(18px,2vw,21px);max-width:44ch;margin:18px auto 26px;text-wrap:balance}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:12px 24px;border-radius:999px;background:var(--wine-bg);color:#fff;text-decoration:none;font-weight:700;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.arch{margin:0;border-radius:24px;overflow:hidden;border:6px solid #fff;box-shadow:0 24px 40px -20px rgb(60 25 10 / .45)}
+.arch img{width:100%;height:auto;display:block}
+
+</style>
+<section class="hero band" id="inicio">
+  <div class="wrap">
+    <div class="intro">
+      <div><p class="hi">Bienvenidos</p>
+      <h1>Catequesis Parroquial</h1></div>
+      <div><p class="lead">Un espacio para todos los catequistas de la Parroquia "El Santo Cristo", en sus diferentes comunidades, para seguir formándose.</p>
+      <a class="btn" href="#material">Ver el material
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg></a></div>
+    </div>
+    <figure class="arch">
+      <img src="parroquia-frente.jpg" alt="Frente de la Parroquia El Santo Cristo, con sus arcos de ladrillo y el campanario" width="1600" height="900">
+    </figure>
+  </div>
+</section>
+
+<style>
+.sec-h{display:flex;align-items:end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:28px}
+.sec-h h2{font-size:clamp(34px,4.5vw,48px)}
+.sec-h p{margin:6px 0 0;color:var(--soft);max-width:52ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px}
+.card{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px;text-decoration:none;transition:transform .2s,box-shadow .2s}
+a.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px -14px rgb(60 30 10 / .35)}
+.card svg.ico{width:84px;height:84px;margin-bottom:18px}
+.card h3{font-size:30px;margin-bottom:6px}
+.card p{margin:0;color:var(--soft);font-size:16px}
+.card .go{margin-top:auto;padding-top:18px;font-weight:700;color:var(--wine);font-size:15px;display:inline-flex;gap:6px;align-items:center}
+</style>
+<section class="band" id="catequesis">
+  <div class="wrap">
+    <div class="sec-h"><div><h2>Catequesis</h2><p>Las etapas que acompañamos en nuestras comunidades.</p></div></div>
+    <div class="grid">
+      <!-- Para que una tarjeta lleve a su carpeta, cambiá <div class="card"> por <a class="card" href="LINK" target="_blank" rel="noopener"> -->
+      <div class="card">
+        <svg class="ico" viewBox="0 0 84 84" aria-hidden="true"><circle cx="42" cy="42" r="42" fill="#fbe6ad"/><g stroke="#d9a441" stroke-width="2.5" stroke-linecap="round"><path d="M42 8v8M24 14l4 7M60 14l-4 7"/></g><circle cx="42" cy="29" r="11" fill="#fff" stroke="#d9a441" stroke-width="2.5"/><path d="M42 23v12M36 29h12" stroke="#d9a441" stroke-width="2.5"/><path d="M26 44h32c0 10-7 16-16 16s-16-6-16-16z" fill="#d9a441"/><path d="M42 60v10M33 72h18" stroke="#b8862a" stroke-width="4" stroke-linecap="round"/></svg>
+        <h3>1º y 2º Comunión</h3>
+        <p>Preparación para la Primera Comunión de niños y niñas.</p>
+      </div>
+      <div class="card">
+        <svg class="ico" viewBox="0 0 84 84" aria-hidden="true"><circle cx="42" cy="42" r="42" fill="#fde0cf"/><path d="M42 72c-16 0-24-11-22-24 2-9 9-14 9-24 7 5 9 12 9 17 2-9 8-15 15-19-2 9 8 15 9 26 1 14-7 24-20 24z" fill="#ef7b2d"/><path d="M42 72c-8 0-12-6-11-12 1-5 5-7 6-12 4 4 4 8 4 10 2-4 5-6 8-8 0 6 5 8 5 13 0 6-4 9-12 9z" fill="#f6b23e"/><path d="M30 52c6 0 9 3 12 7 3-4 6-7 12-7-3 5-7 9-12 10-5-1-9-5-12-10z" fill="#fff"/></svg>
+        <h3>Confirmación</h3>
+        <p>Camino de jóvenes hacia el sacramento de la Confirmación.</p>
+      </div>
+      <div class="card">
+        <svg class="ico" viewBox="0 0 84 84" aria-hidden="true"><circle cx="42" cy="42" r="42" fill="#e6dcf2"/><path d="M16 30c9-4 18-4 26 2v32c-8-6-17-6-26-2z" fill="#fff" stroke="#7b4fa8" stroke-width="2.5" stroke-linejoin="round"/><path d="M68 30c-9-4-18-4-26 2v32c8-6 17-6 26-2z" fill="#fff" stroke="#7b4fa8" stroke-width="2.5" stroke-linejoin="round"/><path d="M55 38v14M49 44h12" stroke="#8e1b2c" stroke-width="2.5" stroke-linecap="round"/><path d="M22 40h12M22 46h12M22 52h10" stroke="#c5b2dc" stroke-width="2" stroke-linecap="round"/></svg>
+        <h3>Adultos</h3>
+        <p>Catequesis para adultos que quieren recibir los sacramentos.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.alt{background:light-dark(#fbf5e9,#241c18);border-block:1px solid var(--line)}
+.folder{flex-direction:row;align-items:center;gap:18px}
+.folder svg{flex:none;width:58px;height:58px}
+.folder h3{font-size:28px;margin:0}
+.folder p{font-size:15px}
+.folder .arrow{margin-left:auto;flex:none;color:var(--wine)}
+</style>
+<section class="band alt" id="material">
+  <div class="wrap">
+    <div class="sec-h"><div><h2>Material de trabajo</h2><p>Planillas y programas para organizar los encuentros. Se abren en Google Drive.</p></div></div>
+    <div class="grid">
+      <a class="card folder" href="https://drive.google.com/drive/folders/1gifiNgE5g0pbHyw4rwc1f8pZeqhosU1L" target="_blank" rel="noopener">
+        <svg viewBox="0 0 58 58" aria-hidden="true"><path d="M4 14a4 4 0 0 1 4-4h14l6 6h22a4 4 0 0 1 4 4v26a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z" fill="#f0c24f"/><path d="M4 22h50v24a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z" fill="#f6d57e"/><path d="M16 32h26M16 39h18" stroke="#8a6a1f" stroke-width="3" stroke-linecap="round"/></svg>
+        <div><h3>Planillas</h3><p>Asistencia, inscripciones y registros.</p></div>
+        <svg class="arrow" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+      </a>
+      <a class="card folder" href="https://drive.google.com/drive/folders/1eWCzZVxWM9252UjeJIthwIlNgC5ZsCJi" target="_blank" rel="noopener">
+        <svg viewBox="0 0 58 58" aria-hidden="true"><path d="M4 14a4 4 0 0 1 4-4h14l6 6h22a4 4 0 0 1 4 4v26a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z" fill="#b5a99c"/><path d="M4 22h50v24a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4z" fill="#d6cdc2"/><path d="M16 31h26M16 37h26M16 43h14" stroke="#6b5d55" stroke-width="3" stroke-linecap="round"/></svg>
+        <div><h3>Programas</h3><p>Contenidos y planificación de cada etapa.</p></div>
+        <svg class="arrow" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="recursos">
+  <div class="wrap">
+    <div class="sec-h"><div><h2>Recursos</h2><p>Para seguir creciendo como catequistas.</p></div></div>
+    <div class="grid">
+      <a class="card" href="https://drive.google.com/drive/folders/10IKUHWBSu3qwREjKN8cHGqK1izSvTZR2" target="_blank" rel="noopener">
+        <svg class="ico" viewBox="0 0 84 84" aria-hidden="true"><circle cx="42" cy="42" r="42" fill="#fbe6ad"/><path d="M42 24 14 36l28 12 28-12z" fill="#8e1b2c"/><path d="M24 41v13c0 5 8 9 18 9s18-4 18-9V41l-18 8z" fill="#b8323f"/><path d="M66 38v16" stroke="#d9a441" stroke-width="3" stroke-linecap="round"/><circle cx="66" cy="56" r="3.5" fill="#d9a441"/></svg>
+        <h3>Formación</h3>
+        <p>Documentos y cursos para la formación de catequistas.</p>
+        <span class="go">Abrir carpeta →</span>
+      </a>
+      <a class="card" href="https://drive.google.com/drive/folders/1aBtdUvM-GTMJKfr_jyd4o_3zydyNJV0W" target="_blank" rel="noopener">
+        <svg class="ico" viewBox="0 0 84 84" aria-hidden="true"><circle cx="42" cy="42" r="42" fill="#d9ecdf"/><rect x="20" y="24" width="30" height="38" rx="4" fill="#fff" stroke="#3f7a52" stroke-width="2.5"/><rect x="34" y="20" width="30" height="38" rx="4" fill="#fff" stroke="#3f7a52" stroke-width="2.5"/><path d="M41 31h16M41 38h16M41 45h10" stroke="#8cc29e" stroke-width="2.5" stroke-linecap="round"/><circle cx="57" cy="58" r="9" fill="#f0c24f"/><path d="M53 58h8M57 54v8" stroke="#2b2320" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <h3>Recursos</h3>
+        <p>Fichas, dinámicas, imágenes y material para los encuentros.</p>
+        <span class="go">Abrir carpeta →</span>
+      </a>
+      <a class="card" href="https://drive.google.com/drive/folders/1uP5H308b3zU2_ra40p-IOkmshFqq4QMI" target="_blank" rel="noopener">
+        <svg class="ico" viewBox="0 0 84 84" aria-hidden="true"><circle cx="42" cy="42" r="42" fill="#fde0cf"/><path d="M42 18c3 8 3 12 0 16-3-4-3-8 0-16z" fill="#f6b23e"/><rect x="36" y="34" width="12" height="32" rx="2" fill="#fff" stroke="#c9a46a" stroke-width="2.5"/><path d="M26 68h32" stroke="#8e1b2c" stroke-width="4" stroke-linecap="round"/><g stroke="#f6b23e" stroke-width="2" stroke-linecap="round" opacity=".8"><path d="M28 26l4 4M56 26l-4 4M24 38h5M55 38h5"/></g></svg>
+        <h3>Espiritualidad</h3>
+        <p>Oraciones, retiros y textos para la vida espiritual.</p>
+        <span class="go">Abrir carpeta →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<style>
+.parish .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.parish img{width:100%;height:auto;display:block;border-radius:24px}
+.parish h2{font-size:clamp(34px,4.5vw,48px);margin-bottom:12px}
+.parish p{color:var(--soft);margin:0 0 10px}
+.parish .years{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(60px,9vw,96px);font-weight:700;color:var(--wine);line-height:1}
+@media(max-width:760px){.parish .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band alt parish" id="parroquia">
+  <div class="wrap">
+    <img src="parroquia-arcos.jpg" alt="Galería de arcos a la entrada de la parroquia" width="1400" height="788" loading="lazy">
+    <div>
+      <div class="years">125 años</div>
+      <h2>Nuestra parroquia</h2>
+      <p>Desde 1901, la Parroquia El Santo Cristo acompaña la fe de sus comunidades. En 2026 celebramos 125 años de historia.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.quote{background:var(--wine-bg);color:#fff}
+.quote .wrap{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(28px,6vw,96px);align-items:center;max-width:960px}
+.quote figure{margin:0;border-radius:20px;overflow:hidden;border:6px solid #fff;justify-self:center;width:100%;max-width:280px}
+.quote figure img{width:100%;height:auto;display:block;max-height:560px;object-fit:contain;background:#f3eee8}
+@media(max-width:700px){.quote .wrap{grid-template-columns:1fr;text-align:center}.quote blockquote{margin:0 auto}.quote cite{justify-content:center}.quote figure{max-width:190px;margin:0 auto}}
+.quote blockquote{margin:0 auto;text-align:center;max-width:22ch;font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-weight:500;font-size:clamp(30px,4.2vw,48px);line-height:1.18;text-wrap:balance}
+.quote blockquote::before{content:"\201C";display:block;font-size:2.4em;line-height:.6;height:.42em;color:#f0c24f;font-style:normal}
+.quote cite{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:22px;font-style:normal;font-family:"Nunito Sans",sans-serif;font-size:16px;font-weight:600;letter-spacing:.02em;color:#fbe6ad}
+.quote cite::before,.quote cite::after{content:"";width:32px;height:2px;background:#f0c24f}
+footer{padding:28px max(5vw,18px);text-align:center;color:var(--soft);font-size:15px}
+footer b{color:var(--ink)}
+</style>
+<section class="band quote">
+  <div class="wrap">
+    <figure><img src="santo-cristo.jpg" alt="Imagen del Santo Cristo crucificado de la parroquia" width="900" height="1600" loading="lazy"></figure>
+    <blockquote>Doy gracias a Dios por la confianza que tuvo en mí al designarme para su servicio.
+      <cite>1 Timoteo 1, 12</cite></blockquote>
+  </div>
+</section>
+
+<footer>
+  <b>Parroquia El Santo Cristo</b> · Catequesis Parroquial · 125 años, 1901–2026
+</footer>
+
+</body>
+</html>
