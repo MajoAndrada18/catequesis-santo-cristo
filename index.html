@@ -15,9 +15,11 @@
    COLOUR+TYPE: amarillo dorado dominante, vino del logo como acento; Cormorant + Nunito Sans.
    LAYOUT: encabezado, portada amarilla, tarjetas de catequesis, carpetas, cita, pie. */
 :root{color-scheme:light dark;
-  --bg:light-dark(#fffdf8,#1d1714);--ink:light-dark(#2b2320,#f4ece2);--soft:light-dark(#6b5d55,#c9bcb0);
-  --gold:light-dark(#f0c24f,#3a2d14);--gold-ink:light-dark(#2b2320,#fbe6ad);--wine:light-dark(#8e1b2c,#e98a96);
-  --wine-bg:light-dark(#8e1b2c,#4a1219);--card:light-dark(#ffffff,#2a211d);--line:light-dark(#eadfce,#40342d)}
+  --bg:#fffdf8;--ink:#2b2320;--soft:#6b5d55;--gold:#f0c24f;--gold-ink:#2b2320;--wine:#8e1b2c;
+  --wine-bg:#8e1b2c;--card:#ffffff;--line:#eadfce;--alt:#fbf5e9}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#1d1714;--ink:#f4ece2;--soft:#c9bcb0;--gold:#3a2d14;--gold-ink:#fbe6ad;--wine:#e98a96;
+  --wine-bg:#4a1219;--card:#2a211d;--line:#40342d;--alt:#241c18}}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:80px}
@@ -123,7 +125,7 @@ a.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px -14px rgb(60 30 1
 </section>
 
 <style>
-.alt{background:light-dark(#fbf5e9,#241c18);border-block:1px solid var(--line)}
+.alt{background:var(--alt);border-block:1px solid var(--line)}
 .folder{flex-direction:row;align-items:center;gap:18px}
 .folder svg{flex:none;width:58px;height:58px}
 .folder h3{font-size:28px;margin:0}
